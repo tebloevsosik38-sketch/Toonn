@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TOON — необистро в Пятигорске</title>
+<meta name="claude:search" content="Сайт необистро TOON в Пятигорске: главная, три страницы меню (кухня, напитки, бар), о нас и контакты. Светлый кремовый дизайн с терракотовым логотипом.">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Tenor+Sans&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f8f5ef;--card:#fffdf9;--ink:#1f1c19;--mut:#5c564e;--acc:#933b22;--olive:#59622f;--line:#ddd5c6;box-sizing:border-box;color-scheme:light;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1b1917;--card:#24211e;--ink:#f6f2ea;--mut:#c2bbae;--acc:#f0997a;--olive:#bcc58d;--line:#3d3833;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#1b1917;--card:#24211e;--ink:#f6f2ea;--mut:#c2bbae;--acc:#f0997a;--olive:#bcc58d;--line:#3d3833;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 Manrope,system-ui,sans-serif}
+a{color:var(--acc);text-underline-offset:4px}a:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+nav{position:sticky;top:env(safe-area-inset-top,0);background:var(--bg);border-bottom:1px solid var(--line);display:flex;justify-content:center;padding:10px 4px;z-index:2}
+.tabs{--s:40px;position:relative;display:flex;gap:4px}
+.tabs a{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;height:var(--s);min-width:var(--s);border-radius:40px;color:var(--ink);text-decoration:none;font-size:.82rem;font-weight:600;transition:color .3s,padding .35s}
+.tabs svg{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.tabs .d{fill:currentColor;stroke:none;opacity:.2}
+.tabs span{max-width:0;overflow:hidden;white-space:nowrap;opacity:0;transition:max-width .35s,opacity .25s,margin .35s}
+.tabs a[aria-current]{color:var(--bg);padding:0 12px}
+.tabs a[aria-current] span{max-width:80px;opacity:1;margin-left:6px}
+.goo{position:absolute;inset:0;filter:url(#goo);pointer-events:none}
+.goo i{position:absolute;top:0;left:0;height:var(--s);width:var(--s);border-radius:40px;background:var(--acc);transition:transform .35s cubic-bezier(.3,.7,.2,1),width .35s}
+.goo i+i{transition:transform .6s cubic-bezier(.5,0,.2,1),width .6s}
+@media(max-width:359px){.tabs{--s:36px;gap:2px}}
+@media(prefers-reduced-motion:reduce){.tabs *{transition:none!important}}
+main{max-width:760px;margin:auto;padding:48px 20px 80px}
+section{display:none}section.on{display:block}
+h1,h2,h3,.logo{font-family:"Tenor Sans",Georgia,serif;font-weight:400}
+h1{font-size:clamp(2rem,7vw,3.2rem);line-height:1.15;margin:0 0 24px;text-wrap:balance}
+h2{font-size:1.7rem;line-height:1.25;margin:64px 0 16px;display:flex;align-items:center;gap:16px}h2:after{content:"";height:1px;background:var(--acc);flex:1;min-width:24px;opacity:.5}
+h3{font-size:1.25rem;color:var(--olive);margin:32px 0 6px;padding-top:24px;border-top:1px solid var(--line)}
+p{max-width:62ch}
+.hero{text-align:center}.hero h1{max-width:18ch;margin:40px auto 16px}.hero p{color:var(--mut);margin:0 auto 32px;font-size:1.05rem}
+.logo{font-size:clamp(6rem,32vw,12rem);line-height:1;color:var(--acc);display:flex;justify-content:center;align-items:baseline;margin-bottom:12px}
+.logo i{width:.56em;height:.56em;border:.022em solid;border-radius:50%;margin:0 .01em}
+.logo i+i{border:.065em dotted var(--olive);box-shadow:0 0 0 .01em var(--acc)}
+.sub{letter-spacing:.55em;padding-left:.55em;color:var(--mut);font-size:.85rem}
+.btn{display:inline-block;border:1px solid var(--acc);border-radius:40px;padding:14px 30px;margin:6px;font-weight:600;text-decoration:none;min-width:230px}
+.btn:first-of-type{background:var(--acc);color:var(--bg)}
+ul{list-style:none;margin:0;padding:4px 20px;background:var(--card);border:1px solid var(--line);border-radius:14px}
+li{display:flex;gap:20px;justify-content:space-between;align-items:flex-start;padding:16px 0;border-bottom:1px solid var(--line)}li:last-child{border:0}
+li span{font-weight:600;line-height:1.45}li small{display:block;color:var(--mut);font-weight:400;font-size:.85rem;margin-top:3px}
+li b{font-family:"Tenor Sans",Georgia,serif;font-weight:400;font-size:1.1rem;color:var(--acc);white-space:nowrap;font-variant-numeric:tabular-nums}
+footer{text-align:center;color:var(--mut);padding:32px 24px;border-top:1px solid var(--line);font-size:.85rem}
+.kin{position:relative;height:2.4em;margin:0 0 16px;font:400 clamp(1.25rem,5.5vw,1.6rem)/2.4 "Tenor Sans",Georgia,serif;color:var(--olive);overflow:hidden}
+.kin span{position:absolute;left:50%;top:0;white-space:nowrap}
+/* Наведение или фокус на пункте меню приглушает остальные */
+.tabs a{transition:color .3s,padding .35s,opacity .2s ease-out}
+.tabs a::after{content:"";position:absolute;inset:0 -2px}
+@media(hover:hover){.tabs:has(>a:hover)>a:not(:hover){opacity:.3}}
+.tabs:has(>a:focus-visible)>a:not(:focus-visible){opacity:.3}
+@media(prefers-reduced-motion:reduce){.tabs a{transition:none}}
+.hero{position:relative;isolation:isolate;overflow:hidden;min-height:600px;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:32px 16px;border-radius:24px;background:#1b1917;color:#f6f2ea;--bg:#1b1917;--ink:#f6f2ea;--mut:#c2bbae;--acc:#f0997a;--olive:#bcc58d}
+.hero .logo,.hero .kin{align-self:stretch}.hero h1{margin-top:24px}
+.flux{position:absolute;inset:0;width:100%;height:100%;z-index:-1;opacity:.55}
+/* Без синей подсветки при нажатии, мягкие переходы */
+*{-webkit-tap-highlight-color:transparent}
+a,.btn,canvas,.kin{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+a:focus:not(:focus-visible){outline:0}
+main a[href^="tel"],main a[href^="mailto"]{-webkit-user-select:text;user-select:text}
+main a.btn{-webkit-user-select:none;user-select:none;transition:transform .3s cubic-bezier(.22,.8,.24,1),filter .3s,background-color .3s}
+@media(hover:hover){.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}}
+.btn:active{transform:scale(.97)}
+section.on{animation:in .6s cubic-bezier(.22,.8,.24,1) both}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+.tabs a{transition:color .45s cubic-bezier(.22,.8,.24,1),padding .5s cubic-bezier(.22,.8,.24,1),opacity .35s ease}
+.tabs span{transition:max-width .5s cubic-bezier(.22,.8,.24,1),opacity .4s,margin .5s cubic-bezier(.22,.8,.24,1)}
+.goo i{transition:transform .5s cubic-bezier(.22,.8,.24,1),width .5s cubic-bezier(.22,.8,.24,1)}
+.goo i+i{transition:transform .75s cubic-bezier(.22,.8,.24,1),width .75s cubic-bezier(.22,.8,.24,1)}
+@media(prefers-reduced-motion:reduce){section.on{animation:none}.tabs *,.goo i,main a.btn{transition:none!important}}
+</style></head><body>
+<nav aria-label="Разделы"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="goo" x="-20%" y="-50%" width="140%" height="200%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="6"/><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 20 -9"/></filter></svg><div class="tabs"><div class="goo" aria-hidden="true"><i></i><i></i></div><a href="#home" aria-label="Главная"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="d"><path d="M5 10.5 12 4l7 6.5V20H5z"/></g><path d="M3 12l9-8 9 8M5 10.5V20h5v-6h4v6h5v-9.5"/></svg><span>Главная</span></a><a href="#kitchen" aria-label="Кухня"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="d"><circle cx="14" cy="12" r="6"/></g><circle cx="14" cy="12" r="6"/><path d="M4 3v5a2 2 0 0 0 4 0V3M6 3v18"/></svg><span>Кухня</span></a><a href="#drinks" aria-label="Напитки"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="d"><path d="M5 9h12v5a6 6 0 0 1-12 0z"/></g><path d="M5 9h12v5a6 6 0 0 1-12 0zM17 10h1.5a2.5 2.5 0 0 1 0 5H17M9 3v3M13 3v3"/></svg><span>Напитки</span></a><a href="#bar" aria-label="Бар"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="d"><path d="M7 3h10v4a5 5 0 0 1-10 0z"/></g><path d="M7 3h10v4a5 5 0 0 1-10 0zM12 12v9M8 21h8"/></svg><span>Бар</span></a><a href="#about" aria-label="О нас"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="d"><circle cx="12" cy="12" r="9"/></g><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.1"/></svg><span>О нас</span></a><a href="#contacts" aria-label="Контакты"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="d"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/></g><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Контакты</span></a></div></nav>
+<main>
+<section id="home">
+<div class="hero"><canvas class="flux" aria-hidden="true"></canvas><div class="logo" role="img" aria-label="TOON">t<i></i><i></i>n</div><div class="sub">необистро</div>
+<h1>Другая кавказская кухня в скрытом дворике Пятигорска</h1>
+<div class="kin" role="img" aria-label="Пицца хоровац, вина Армении и Грузии, вечеринки во дворике"></div>
+<p>Авторские блюда, вино и вечеринки. Ежедневно с 11:00 до 23:00.</p>
+<a class="btn" href="#kitchen">Смотреть меню</a><a class="btn" href="tel:+79614898991">Забронировать стол</a></div>
+</section>
+<section id="kitchen"><h1>Кухня</h1></section>
+<section id="drinks"><h1>Напитки</h1></section>
+<section id="bar"><h1>Бар</h1><p>Крепкие напитки по 50 мл, десертные вина по 125 мл, бутылки по 750 мл.</p></section>
+<section id="about"><h1>О нас</h1>
+<p>TOON — это необистро в скрытом дворике на проспекте 40 лет Октября. Мы готовим кавказскую кухню по-другому: знакомые вкусы встречаются с техниками и продуктами со всего мира.</p>
+<h3>На тарелке</h3><p>Пицца хоровац с цыплёнком, пироги с осетинским сыром, сувлаки, рамен с уткой и пахлава с рикоттой.</p>
+<h3>В бокале</h3><p>Вина Армении, Грузии, России и других стран, кавказские дистилляты, кофе и авторские чаи.</p>
+<h3>Вечером</h3><p>Вечеринки. О ближайшей спросите по телефону.</p></section>
+<section id="contacts"><h1>Контакты</h1>
+<h3>Адрес</h3><p>Пятигорск, проспект 40 лет Октября, 89А, 1 этаж<br><a href="https://yandex.ru/maps/?text=Пятигорск%2C%20проспект%2040%20лет%20Октября%2C%2089А" target="_blank" rel="noopener">Открыть на карте</a></p>
+<h3>Бронь столов</h3><p><a href="tel:+79614898991">+7 961 489-89-91</a></p>
+<h3>Почта</h3><p><a href="mailto:toon26@yandex.ru">toon26@yandex.ru</a></p>
+<h3>Часы работы</h3><p>Ежедневно с 11:00 до 23:00</p></section>
+</main>
+<footer>TOON, необистро. Если у вас есть аллергия на какие-либо продукты, сообщите официанту.</footer>
+<script>
+// Строка: название;уточнение;цена. Строка с # открывает раздел.
+const M={
+kitchen:`#Что-то поесть
+Пицца хоровац-цыплёнок;460 г;690
+Пицца груша-горгонзола;390 г;820
+Пицца креветка-цуккини;460 г;820
+Чизбургер;380 г;650
+Бургер с телятиной и копчёной вишней;390 г;700
+TOON-сэндвич с цыплёнком и картофелем фри;350 г;670
+Пирог с картофелем и осетинским сыром;300 г;450
+Пирог с ботвой и осетинским сыром;300 г;550
+Пирог мясной;400 г;730
+#Лапша и острое
+Чеддер-рамен с беконом / брискетом;попкорн, маринованное яйцо, нори, бульон;850 / 1100
+Том ям рамен 🌶🌶;креветки темпура, грибы, томаты, яйцо, нори;850
+Пад тай с креветкой;рисовая лапша, цыплёнок, арахис, яйцо, лук;670
+Якисоба с курицей;лапша рамен, бекон, овощи, стружка тунца;590
+Маринованные грибы муэр 🌶;луковое масло, паста чили, битые огурцы, кунжут;430
+Капуста кимчи 🌶🌶🌶;пекинская капуста, фирменный соус;350
+#Стартеры
+Дзадзыки / пита;250 г;370
+Хумус / пита;220 г;350
+Икра щуки / копчёная сметана / чипсы;380 г;950
+Тар-тар из телятины, копчёная вишня, мусс пармезан;250 г;850
+Татаки из телятины / вешенки / шпинат;120 г;750
+Рийет из лосося / карамель-лук / варенье / чиабатта;230 г;690
+Паштет / карамель-лук / варенье / чиабатта;350 г;450
+#Салаты
+Стейк-салат: телятина, томаты, артишоки, перечный соус;270 г;850
+Нисуаз;250 г;650
+Кавказская брынза / вяленые томаты / мочёный персик;320 г;490
+Авокадо / салат микс / огурец / сельдерей;160 г;390
+Цыплёнок тандури / батат / чатни;350 г;620
+#Супы
+Рамен с уткой;500 г;650
+Сливочный с морепродуктами;420 г;750
+Лапша с цыплёнком и шпинатом;350 г;450
+#Горячее
+Лосось / крем из сельдерея / спаржа;280 г;1100
+Телятина / овощи гриль / соус демигляс;380 г;1100
+Стейк из тунца / айсберг гриль / апельсиновый соус;300 г;850
+Утиное филе / шпинат / инжир;290 г;690
+Сувлаки с цыплёнком / с телятиной;370 г;700 / 850
+Орзо / креветка / соус пармезан-биск;260 г;650
+Картофель с томлёной телятиной;360 г;700
+Вареники с творогом / лосось / сливочный понзу;350 г;720
+Стриплойн / томатная сальса;350 г;1550
+Мини де-воляй / картофельное пюре by Zoe;260 г;590
+Хрустящий цыплёнок / салат микс / огуречный соус;320 г;650
+#Вдогонку
+Оливы с трюфельным маслом;70 г;350
+Артишок с трюфельным маслом;70 г;450
+Овощи гриль;120 г;350
+Батат фри;150 г;350
+Картофель по-деревенски / фри;150 г;300
+Битые огурцы;70 г;150
+Хлебная корзина;200 г;150
+Соус томатный / перечный апельсин;50 г;120
+Соус пармезан / блю чиз;50 г;150
+Сыры;150 г;750
+#На десерт
+Ягодный пирог;180 г;350
+Пахлава с рикоттой / пломбир;220 г;450
+Чизкейк солёная карамель / банан / крем-кофе;200 г;390
+Штрудель / пломбир;200 г;390
+Лимонно-маковый бисквит / ванильный пломбир;180 г;390
+Ягодный тирамису;150 г;450
+Варенье в ассортименте;60 г, состав уточните у официанта;150`,
+drinks:`#Soft
+Кола;330 мл;300
+Сок апельсин / вишня / яблоко / томат;200 мл;200
+Минеральная вода газ. / негаз.;450 мл;150
+Рычал-Су;500 мл;250
+#Холодные напитки
+Свежевыжатый сок апельсин / грейпфрут;250 мл;350
+Бамбл-кофе;280 мл;350
+Эспрессо-тоник;280 мл;300
+Милкшейк ванильный / шоколадный;300 мл;320
+Лимонад апельсин-эстрагон / ягодный;300 мл;300
+Айсти бергамот / смородина;300 мл;280
+Айсти молочный улун / фейхоа;300 мл;280
+Лимонад огурец / щавель;300 мл;280
+#Кофе и какао
+Американо / эспрессо;180 / 34 мл;220
+Кофе в турке;100 мл;220
+Раф с абрикосовым урбечом / раф;300 мл;300
+Какао;300 мл;300
+Капучино;250 / 300 мл;250 / 280
+Латте;300 мл;280
+Флэт уайт;250 мл;280
+Альтернативное / безлактозное молоко;;75
+Сиропы;;40
+#Чаи классические
+Ассам / ассам с бергамотом;500 мл;350
+Молочный улун / луговые травы;500 мл;350
+Те Гуань Инь;1000 мл;500
+Габа «Чистый разум»;1000 мл;500
+Да Хун Пао «Чайный император»;1000 мл;500
+#Чаи авторские
+Облепиха / апельсин / имбирь;500 мл;500
+Вишня / корица / мята;500 мл;500
+Липа / тимьян / имбирь;500 мл;450
+Молочный улун / апельсин-эстрагон;500 мл;450
+#Пиво и сидр
+Kilikia Premium, светлый лагер;500 мл;375
+Kilikia Dark, тёмный лагер;500 мл;375
+Krone Blanche, нефильтрованное;450 мл;375
+Балтика Брю Блонд / Брюн;500 мл;370
+Leffe Brune, тёмный эль;330 мл;470
+Leffe Blonde, светлый эль;330 мл;450
+Сидр яблочный полусладкий;Василеостровская пивоварня, 750 мл;850
+Clausthaler Original, безалкогольное;500 мл;350`,
+bar:`#Водка
+Шмидт Суприм;Беларусь;350
+Чистые росы;Россия;350
+Айс Ривер;Россия;280
+Finlandia;Финляндия;300
+#Дистилляты
+Муш тутовник / кизил;Армения;350
+Чача Асканели Золотая;Грузия;450
+Анасеули хурма выдержанная;Грузия;450
+#Коньяк и бренди
+Ани 7 лет;Армения;500
+Арарат абрикос 6 лет / вишня / 5 лет;Армения;450
+Арарат 3 года;Армения;350
+Martell VS;Франция;650
+Courvoisier VS / VSOP;Франция;750 / 900
+Кальвадос Marquis de Montdidier VSOP;Франция;750
+#Виски и бурбон
+Balvenie Double Wood 12 лет;Шотландия;1000
+Highland Cattle 3 года;Шотландия;400
+Jameson;Ирландия;550
+Jack Daniel’s;США;500
+Jim Beam;США;450
+#Ром, текила, джин
+Mezan Chiriqui 5 лет;ром, Ямайка;400
+Legendario Añejo;ром, Куба;470
+Buen Amigo Silver / Gold;текила;450
+Olmeca Silver;текила;500
+Espolon Blanco;текила;600
+Lockwood Original Dry;джин, Россия;300
+Roku;джин, Япония;650
+#Десертные вина по бокалам
+Мтаврули Киндзмараули, п/сл;Грузия;450
+Библиотека Кангун-Алиготе, белое п/сл;Армения;400
+Библиотека Арени-Ахтанак, красное п/сл;Армения;400
+#Белые вина
+Kef by Karas Кангун-Шенен Блан;Армения;3300
+Holani Воскеат-Кангун;Армения;3000
+Ркацители Квеври Askaneli;Грузия;3300
+Col Monier Совиньон Блан;Италия;3600
+Taka Совиньон Блан;Новая Зеландия;5500
+Холодный туман, Усадьба Дивноморское;Россия;3300
+Бельбек Рислинг;Крым;3000
+Chablis Maison Olivier Tricon;Франция;7500
+J. Bouchon Шардоне Резерва;Чили;4500
+#Красные вина
+Kef by Karas Мальбек;Армения;3300
+Holani Мальбек;Армения;3000
+Michel Scheid Пино Нуар;Германия;4200
+Artwine Саперави Askaneli;Грузия;3000
+Col Monier Мерло;Италия;3600
+Вечерница, Усадьба Дивноморское;Россия;3300
+Бельбек Каберне Фран;Крым;3000
+J. Bouchon Карменер / Сира Резерва;Чили;4500
+#Розовые вина
+Holani Арени Нуар;Армения;3000
+Santa Monica Зинфандель, п/сл;США;3900`};
+for(const k in M)document.getElementById(k).insertAdjacentHTML('beforeend',M[k].split('#').slice(1).map(b=>{const[h,...r]=b.trim().split('\n');return`<h2>${h}</h2><ul>`+r.map(l=>{const[n,s,p]=l.split(';');return`<li><span>${n}<small>${s}</small></span><b>${p} ₽</b></li>`}).join('')+'</ul>'}).join(''));
+function go(){let id=location.hash.slice(1);if(!['home','kitchen','drinks','bar','about','contacts'].includes(id))id='home';
+document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id==id));
+document.querySelectorAll('nav .tabs a').forEach(a=>a.hash=='#'+id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));scrollTo(0,0)}
+const T=document.querySelector('.tabs'),L=[...T.querySelectorAll('a')];
+// Позиция капли считается по итоговым размерам, а не по ходу анимации
+function goo(){const c=getComputedStyle(T),w=parseFloat(c.getPropertyValue('--s')),g=parseFloat(c.columnGap),full=a=>Math.max(w,20+6+24+a.querySelector('span').scrollWidth);
+T.style.width=5*(w+g)+Math.max(...L.map(full))+'px';
+const i=L.findIndex(a=>a.hasAttribute('aria-current'));
+T.querySelectorAll('.goo i').forEach(b=>{b.style.width=full(L[i])+'px';b.style.transform=`translateX(${i*(w+g)}px)`})}
+addEventListener('hashchange',go);go();goo();
+addEventListener('hashchange',goo);addEventListener('resize',goo);document.fonts.ready.then(goo);
+// Бегущая фраза: слова встают по одному, строка остаётся по центру. Фразы меняются здесь.
+(async()=>{const P=[['Пицца','хоровац','цыплёнок'],['Вина','Армении','и Грузии'],['Вечеринки','во','дворике']],K=document.querySelector('.kin'),E='cubic-bezier(.2,.8,.2,1)',V=.72,GAP=10,Y=6*.58;
+const wait=t=>new Promise(r=>setTimeout(r,t));
+const at=(x,y=0,sc=1)=>`translate(${x}px,${y}px) scale(${sc})`;
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+await document.fonts.ready;
+for(let n=0;;n=(n+1)%P.length){
+while(!K.offsetParent||document.hidden)await wait(300);
+K.textContent='';
+const W=P[n].map(t=>{const e=document.createElement('span');e.textContent=t;e.style.opacity=0;K.append(e);return e});
+if(still){const e=W[0];e.textContent=P[n].join(' ');e.style.opacity=1;e.style.transform='translateX(-50%)';await wait(3000);continue}
+let X=[];
+for(let i=0;i<W.length;i++){
+const w=W.slice(0,i+1).map(e=>e.offsetWidth);let x=-(w.reduce((a,b)=>a+b)+GAP*i)/2;
+const N=w.map(v=>{const c=x;x+=v+GAP;return c}),d=(i?430:340)/V;
+const A=W.slice(0,i+1).map((e,j)=>e.animate(j<i?[{transform:at(X[j])},{filter:'blur(.8px)'},{transform:at(N[j]),filter:'blur(0)'}]:[{opacity:0,transform:at(N[j]+(i?88:0),i?0:Y,.992),filter:'blur(3.5px)'},{opacity:1,transform:at(N[j]),filter:'blur(0)'}],{duration:d,easing:E,fill:'forwards'}));
+if(i)W[i].style.opacity=1;else W[0].style.opacity=1;
+X=N;await Promise.all(A.map(a=>a.finished))}
+await wait(1100);
+await Promise.all(W.map((e,j)=>e.animate([{opacity:1,transform:at(X[j]),filter:'blur(0)'},{opacity:0,transform:at(X[j],-Y),filter:'blur(2.5px)'}],{duration:260/V,easing:'cubic-bezier(.4,0,.2,1)',fill:'forwards'}).finished));
+await wait(220)}})();
+// FluxLines: шейдер из оригинального компонента, без React
+(()=>{const C=document.querySelector('.flux'),H=C.parentElement,gl=C.getContext('webgl2',{antialias:false,depth:false});if(!gl)return;
+const V=`#version 300 es
+in vec2 a;void main(){gl_Position=vec4(a,0.,1.);}`;
+const F=`#version 300 es
+precision highp float;precision highp int;
+uniform vec2 uResolution,uFlow;uniform float uTime,uSpeed,uScale,uTurbulence,uFluidity,uRimWidth,uSharpness,uShimmer,uGlow,uLine,uMaxHalf,uReveal;
+uniform vec4 uMagnet,uSwirl;out vec4 outColor;
+float hash(vec3 p3){p3=fract(p3*0.1031);p3+=dot(p3,p3.zyx+33.33);return fract((p3.x+p3.y)*p3.z);}
+float smin(float a,float b,float k){float r=exp2(-a/k)+exp2(-b/k);return -k*log2(r);}
+float sinlerp(float a,float b,float w){return mix(a,b,(sin(w*3.14159265-3.14159265/2.0)+1.0)/2.0);}
+float vn(vec2 p,float s,float seed){vec2 c=floor(p/s),r=mod(p,s);
+float g1=hash(vec3(c,seed)),g2=hash(vec3(c.x+1.0,c.y,seed)),g3=hash(vec3(c.x+1.0,c.y+1.0,seed)),g4=hash(vec3(c.x,c.y+1.0,seed));
+return sinlerp(sinlerp(g1,g2,r.x/s),sinlerp(g4,g3,r.x/s),r.y/s);}
+float dbn(vec2 p,float s,float seed){float o=s/2.0;
+return (2.0*vn(p,s,seed)+1.5*vn(p+vec2(o,o),s,seed+0.1)+1.25*vn(p+vec2(-o,o),s,seed+0.2)+1.125*vn(p+vec2(o,-o),s,seed+0.3)+vn(p+vec2(-o,-o),s,seed+0.4))/7.0;}
+void main(){
+float ref=700.0/uScale;vec2 frag=gl_FragCoord.xy;
+vec2 tm=(frag-uMagnet.xy)/uResolution.y;
+float pull=uMagnet.z*exp(-dot(tm,tm)/(uMagnet.w*uMagnet.w));
+if(pull>0.001){float a=pull*0.55,c=cos(a),s=sin(a);frag=uMagnet.xy+mat2(c,s,-s,c)*(frag-uMagnet.xy);}
+if(uSwirl.w>0.0){vec2 d=frag-uSwirl.xy;float a=uSwirl.w*exp(-dot(d,d)/(uSwirl.z*uSwirl.z)),c=cos(a),s=sin(a);frag=uSwirl.xy+mat2(c,s,-s,c)*d;}
+vec2 p=frag/uResolution.y*ref;
+float spd=200.0*uSpeed,t=uTime;vec2 dir=uFlow,perp=vec2(-dir.y,dir.x);
+float d1=vn(p+perp*(t*spd),60.0,10.0)*50.0*uTurbulence;
+float d2=vn(p-perp*(t*spd),120.0,15.0)*100.0*uTurbulence;
+float peaks=dbn(p+d1+dir*(t*spd*0.5),40.0,1.0);
+float peaks2=dbn(p+d2-dir*(t*spd*0.5),40.0,0.0);
+float field=smin(peaks,peaks2,uFluidity);
+float slope=length(vec2(dFdx(field),dFdy(field)));
+float gap=abs(field-0.4),pixels=gap/max(slope,1e-6);
+float across=max(gap/(uRimWidth*0.5),pixels/uMaxHalf);
+float band=5.0*uRimWidth*(1.0-across);
+float reveal=smoothstep(0.2,0.85,pull);
+float shimmer=vn(p+dir*(t*spd*0.5),60.0,12.0)*uShimmer*(1.0-reveal*0.75);
+float glow=pow(clamp(band-shimmer,0.0,1.0),uSharpness)*uGlow*(1.0+reveal*0.25);
+float core=uLine>0.0?smoothstep(uLine+0.75,uLine-0.75,pixels)*max(smoothstep(0.08,0.6,glow),reveal):0.0;
+float shine=clamp(glow,0.0,1.0);
+float e=max(shine*shine,core*0.85)*uReveal;
+outColor=vec4(e);}`;
+const sh=(t,src)=>{const x=gl.createShader(t);gl.shaderSource(x,src);gl.compileShader(x);return x},P=gl.createProgram();
+gl.attachShader(P,sh(gl.VERTEX_SHADER,V));gl.attachShader(P,sh(gl.FRAGMENT_SHADER,F));gl.bindAttribLocation(P,0,'a');gl.linkProgram(P);
+if(!gl.getProgramParameter(P,gl.LINK_STATUS))return console.warn(gl.getProgramInfoLog(P));gl.useProgram(P);
+gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,2,gl.FLOAT,false,0,0);
+const U=n=>gl.getUniformLocation(P,n),f=(n,v)=>gl.uniform1f(U(n),v);
+gl.uniform2f(U('uFlow'),0,-1);
+Object.entries({uSpeed:.5,uScale:1.6,uTurbulence:1,uFluidity:.1,uRimWidth:.2,uSharpness:2.5,uShimmer:1.5,uGlow:2}).forEach(([n,v])=>f(n,v));
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches,pt={x:0,y:0,in:false},mg={x:0,y:0,a:0},sw={x:0,y:0,age:10};
+let time=0,reveal=still?1:0,last=0;
+const move=e=>{const b=H.getBoundingClientRect(),x=e.clientX-b.left,y=e.clientY-b.top,k=C.width/Math.max(1,b.width),was=pt.in;
+pt.in=b.width>0&&x>=0&&y>=0&&x<=b.width&&y<=b.height;pt.x=x*k;pt.y=(b.height-y)*k;if(pt.in&&!was&&mg.a<.05){mg.x=pt.x;mg.y=pt.y}};
+addEventListener('pointermove',move,{passive:true});
+addEventListener('pointerdown',e=>{move(e);if(pt.in&&!still){sw.x=pt.x;sw.y=pt.y;sw.age=0}},{passive:true});
+const off=e=>{if(e.pointerType!=='mouse')pt.in=false};addEventListener('pointerup',off);addEventListener('pointercancel',off);
+document.documentElement.addEventListener('pointerleave',()=>pt.in=false);
+function draw(now){requestAnimationFrame(draw);
+const dt=last?Math.min(.05,(now-last)/1000):1/60;last=now;if(!C.offsetParent)return;
+const k=Math.min(devicePixelRatio||1,2),w=Math.round(C.clientWidth*k),h=Math.round(C.clientHeight*k);
+if(C.width!=w||C.height!=h){C.width=w;C.height=h;gl.viewport(0,0,w,h)}
+if(!still){time+=dt;reveal=Math.min(1,reveal+dt/1.8)}sw.age+=dt;
+if(pt.in){const q=1-Math.exp(-dt/.15);mg.x+=(pt.x-mg.x)*q;mg.y+=(pt.y-mg.y)*q}
+mg.a+=((pt.in?1:0)-mg.a)*(1-Math.exp(-dt/.3));
+const g=sw.age,tw=1.9*Math.min(1,g/.23)*Math.exp(-Math.max(0,g-.23)*1.1);
+gl.uniform2f(U('uResolution'),w,h);f('uTime',time);f('uLine',k*.5);f('uMaxHalf',28*k);f('uReveal',reveal*reveal*(3-2*reveal));
+gl.uniform4f(U('uMagnet'),mg.x,mg.y,mg.a,.35);gl.uniform4f(U('uSwirl'),sw.x,sw.y,h*.22*(1+g*.5),g<6?tw:0);
+gl.drawArrays(gl.TRIANGLES,0,3)}
+requestAnimationFrame(draw)})();
+</script></body></html>
